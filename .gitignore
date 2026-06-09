@@ -1,0 +1,31 @@
+# Build output
+target/
+build/
+*.class
+*.war
+*.jar
+
+# IDE
+.idea/
+*.iml
+.settings/
+.classpath
+.project
+.vscode/
+
+# Logs & runtime
+derby.log
+email_log.txt
+*.log
+
+# Secrets
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp / unrelated
+temp/
+DSA/
+ImageEditor/

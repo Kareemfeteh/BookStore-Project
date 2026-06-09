@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: bookstore
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: DB_PATH
+        value: /usr/local/tomcat/db/CCIT2
